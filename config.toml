@@ -1,0 +1,57 @@
+# File Manager Configuration
+# This is an optional configuration file for the file manager.
+# Place it in the project root or user config directory.
+
+[ui]
+# Theme selection (currently only "default" is supported)
+theme = "default"
+
+# Confirm before destructive operations (delete, overwrite)
+confirm_delete = true
+confirm_overwrite = true
+
+# Delete mode: "trash" (use send2trash if available) or "permanent"
+delete_mode = "trash"
+
+# Show hidden files by default
+show_hidden = true
+
+[keybindings]
+# Timeout in milliseconds for multi-key sequences (e.g., "gg")
+sequence_timeout_ms = 500
+
+[paths]
+# Default starting directories for left and right panes
+# Use "~" for home directory, or provide absolute paths
+left_pane_start = "~"
+right_pane_start = "~"
+
+[performance]
+# Maximum number of directory entries to show without warning
+max_entries_warning = 10000
+
+# Enable lazy loading for large directories
+lazy_loading = true
+
+[logging]
+# Log level: "DEBUG", "INFO", "WARNING", "ERROR"
+level = "INFO"
+
+# Log file path (relative to project root)
+log_file = ".cache/app.log"
+
+# Rotate log file when it reaches this size (in bytes)
+max_log_size = 1048576  # 1 MB
+
+[features]
+# Enable experimental features (currently none)
+experimental = false
+
+# Show file icons (emoji/unicode)
+show_icons = true
+
+# Show file size in list
+show_size = true
+
+# Show modification time in list
+show_mtime = true

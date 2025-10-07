@@ -69,8 +69,11 @@ run: ## Run the file manager application
 
 ##@ Documentation
 
-docs: ## Generate documentation (placeholder for future documentation)
-	@echo "Documentation generation not yet implemented"
+docs: ## Build the static documentation site
+	mkdocs build -d site
+
+serve: ## Serve the documentation site locally for live preview
+	mkdocs serve -a 0.0.0.0:8000
 
 ##@ Release
 

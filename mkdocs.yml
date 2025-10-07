@@ -1,0 +1,16 @@
+site_name: File Manager (fmv)
+theme: material
+nav:
+  - "Overview": "index.md"
+  - "Getting Started": "getting-started.md"
+  - "Browsing and Panes": "browsing-and-panes.md"
+  - "Navigation and Keybindings": "navigation-and-keybindings.md"
+  - "File Operations": "file-operations.md"
+  - "Status and Feedback": "status-and-feedback.md"
+  - "Configuration": "configuration.md"
+  - "Troubleshooting": "troubleshooting.md"
+markdown_extensions:
+  - tables
+  - admonition
+  - toc
+repo_url: https://git.swedishembedded.net/tutorial/file-manager

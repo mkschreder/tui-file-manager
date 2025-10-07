@@ -3,6 +3,17 @@
 A console-based TUI file manager inspired by Midnight Commander, with vim- style
 navigation for power users.
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=zoeViZsqZ1Q" target="_blank">
+    <img src="https://img.youtube.com/vi/zoeViZsqZ1Q/hqdefault.jpg" alt="YouTube Video" style="max-width: 100%; border-radius: 8px;">
+  </a>
+</p>
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=zoeViZsqZ1Q" target="_blank">
+    ▶️ Watch demo on YouTube
+  </a>
+</p>
+
 ## Features
 
 - **Dual-pane browsing** with clear active-pane focus
